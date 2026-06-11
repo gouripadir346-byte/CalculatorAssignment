@@ -204,5 +204,4 @@ public class MainActivity extends AppCompatActivity {
                 txtDisplay.setText(store);
             }
         });
-    }
-}
+    }}
