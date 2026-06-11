@@ -7,8 +7,6 @@
     android:orientation="vertical"
     android:padding="16dp">
 
-
-
     <TextView
         android:id="@+id/txtDisplay"
         android:layout_width="match_parent"
@@ -72,7 +70,6 @@
             android:textColor="@color/white"
             android:textSize="20sp" />
     </LinearLayout>
-
 
     <LinearLayout
         android:layout_width="match_parent"
@@ -232,7 +229,6 @@
             </LinearLayout>
 
         </LinearLayout>
-
 
         <Button
             android:id="@+id/btnEqual"
